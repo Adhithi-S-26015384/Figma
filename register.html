@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>TechFest 2027</header>
+  <main>
+    <h2>Event Registration</h2>
+    <form action="success.html">
+      <label>Full Name <input type="text" required></label>
+      <label>Email <input type="email" required></label>
+      <label>Phone Number <input type="tel" pattern="[0-9]{10}" title="Enter 10 digits" required></label>
+      <label>College <input type="text" required></label>
+      <label>Select Event
+        <select required>
+          <option value="">Choose</option>
+          <option>Hackathon</option>
+          <option>Workshop</option>
+          <option>Tech Quiz</option>
+        </select>
+      </label>
+      <button class="button" type="submit">Register</button>
+    </form>
+  </main>
+  <footer>Designed by Adhithi S</footer>
+</body>
+</html>
